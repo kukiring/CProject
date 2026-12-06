@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Kuki\\source\\repos\\202107005\uAE30\uB9D0\uACFC\uC81C1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{60C44F0F-FD12-4EC3-9E10-856608D4C6BC}|202107005\uAE30\uB9D0\uACFC\uC81C\\202107005\uAE30\uB9D0\uACFC\uC81C.vcxproj|C:\\Users\\Kuki\\source\\repos\\202107005\uAE30\uB9D0\uACFC\uC81C1\\202107005\uAE30\uB9D0\uACFC\uC81C\\202107005\uAE30\uB9D0\uACFC\uC81C.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{60C44F0F-FD12-4EC3-9E10-856608D4C6BC}|202107005\uAE30\uB9D0\uACFC\uC81C\\202107005\uAE30\uB9D0\uACFC\uC81C.vcxproj|solutionrelative:202107005\uAE30\uB9D0\uACFC\uC81C\\202107005\uAE30\uB9D0\uACFC\uC81C.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11F7198E-8010-4CDB-8D8E-DBCA1AF7CBE7}|child\\child.vcxproj|C:\\Users\\Kuki\\source\\repos\\202107005\uAE30\uB9D0\uACFC\uC81C1\\child\\child.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{11F7198E-8010-4CDB-8D8E-DBCA1AF7CBE7}|child\\child.vcxproj|solutionrelative:child\\child.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "child.cpp",
+              "DocumentMoniker": "C:\\Users\\Kuki\\source\\repos\\202107005\uAE30\uB9D0\uACFC\uC81C1\\child\\child.cpp",
+              "RelativeDocumentMoniker": "child\\child.cpp",
+              "ToolTip": "C:\\Users\\Kuki\\source\\repos\\202107005\uAE30\uB9D0\uACFC\uC81C1\\child\\child.cpp",
+              "RelativeToolTip": "child\\child.cpp",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAAANcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-06T17:40:48.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "202107005\uAE30\uB9D0\uACFC\uC81C.cpp",
+              "DocumentMoniker": "C:\\Users\\Kuki\\source\\repos\\202107005\uAE30\uB9D0\uACFC\uC81C1\\202107005\uAE30\uB9D0\uACFC\uC81C\\202107005\uAE30\uB9D0\uACFC\uC81C.cpp",
+              "RelativeDocumentMoniker": "202107005\uAE30\uB9D0\uACFC\uC81C\\202107005\uAE30\uB9D0\uACFC\uC81C.cpp",
+              "ToolTip": "C:\\Users\\Kuki\\source\\repos\\202107005\uAE30\uB9D0\uACFC\uC81C1\\202107005\uAE30\uB9D0\uACFC\uC81C\\202107005\uAE30\uB9D0\uACFC\uC81C.cpp",
+              "RelativeToolTip": "202107005\uAE30\uB9D0\uACFC\uC81C\\202107005\uAE30\uB9D0\uACFC\uC81C.cpp",
+              "ViewState": "AgIAAEwCAAAAAAAAAAAgwGkCAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-12-06T17:38:31.15Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="202107005기말과제/202107005기말과제.vcxproj" Id="60c44f0f-fd12-4ec3-9e10-856608d4c6bc" />
+  <Project Path="child/child.vcxproj" Id="11f7198e-8010-4cdb-8d8e-dbca1af7cbe7" />
+</Solution>
